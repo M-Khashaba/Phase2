@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Team5")(type "KiCad")(uri "${KIPRJMOD}/Team5.kicad_sym")(options "")(descr "Team 5 project symbols"))
+)

@@ -1,0 +1,4 @@
+(version 1)
+(rule "ESP32 QFN-48 fan-out, 0.35 mm pitch (JLCPCB 2-layer min. 0.1 mm)"
+  (condition "A.intersectsArea('ESP_FANOUT') && B.intersectsArea('ESP_FANOUT')")
+  (constraint clearance (min 0.1mm)))
